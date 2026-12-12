@@ -3,6 +3,7 @@
 import os
 
 # The entry line: 129 characters, limit 160.
+# Verified locally: entry.txt matches LINE exactly, no trailing newline.
 # Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
 LINE = "Butter, garlic, stale sourdough: fry torn bread in garlic butter till golden, shower with flaky salt — a £30 starter for pennies."
 
